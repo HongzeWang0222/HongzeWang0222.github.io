@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hongze Wang — Zhejiang University</title>
+  <meta name="description" content="Hongze Wang is a Master's student at the College of Control Science and Engineering, Zhejiang University, focusing on Multimodal Large Language Models and AI Agents." />
+  <meta property="og:title" content="Hongze Wang — Zhejiang University" />
+  <meta property="og:description" content="Master's student in Electronic Information at Zhejiang University. Research interests: Multimodal Large Language Models and AI Agents." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23003F88'/%3E%3Ctext x='50%25' y='53%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='Georgia, serif' font-size='27' font-weight='600' letter-spacing='-1'%3EHW%3C/text%3E%3C/svg%3E" />
+
+  <!-- Fonts: Newsreader (editorial serif), Inter (clean sans), JetBrains Mono (metadata) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Prevent flash of wrong theme before render -->
+  <script>
+    (function () {
+      const saved = localStorage.getItem('theme');
+      const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const theme = saved || (prefersDark ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Hongze Wang Home">
+        <span class="brand-mark" aria-hidden="true">HW</span>
+        <span class="brand-name">Hongze Wang</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link active">About</a>
+        <a href="#research" class="nav-link">Research</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#publications" class="nav-link">Publications</a>
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Toggle color theme"
+          title="Toggle light / dark mode"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path>
+            <path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path>
+            <path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path>
+            <path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path>
+            <path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- Hero / About Section -->
+    <section id="about" class="hero section-reveal">
+      <div class="hero-text">
+        <div class="status-pill">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Master's Student &middot; Zhejiang University</span>
+        </div>
+
+        <h1 class="hero-name">Hongze Wang</h1>
+
+        <p class="hero-affiliation">
+          College of Control Science and Engineering, Zhejiang University
+        </p>
+
+        <div class="hero-bio">
+          <p>
+            I am a Master's student in <strong>Electronic Information</strong> at the
+            <a href="http://www.cse.zju.edu.cn/" target="_blank" rel="noopener noreferrer">College of Control Science and Engineering</a>,
+            <a href="https://www.zju.edu.cn/english/" target="_blank" rel="noopener noreferrer">Zhejiang University</a>,
+            advised by
+            <a href="https://person.zju.edu.cn/dxwang" target="_blank" rel="noopener noreferrer">Prof. Dongxia Wang</a>.
+            Previously, I received my B.Eng. degree in Control Science and Engineering from Zhejiang University in 2026.
+          </p>
+          <p>
+            My research focuses on <strong>Multimodal Large Language Models</strong> and <strong>AI Agents</strong>.
+            I am always open to academic discussions and collaborations&mdash;feel free to reach out via email.
+          </p>
+        </div>
+
+        <div class="contact-bar" aria-label="Contact and Links">
+          <a href="mailto:hongzewang@zju.edu.cn" class="btn btn-primary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+            <span>hongzewang@zju.edu.cn</span>
+          </a>
+
+          <button type="button" class="btn btn-ghost copy-btn" id="copy-email" data-email="hongzewang@zju.edu.cn" aria-label="Copy email address">
+            <svg class="copy-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+              <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+            </svg>
+            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5"></path>
+            </svg>
+            <span class="copy-label">Copy</span>
+          </button>
+
+          <a href="https://github.com/HongzeWang0222" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"></path>
+            </svg>
+            <span>GitHub</span>
+          </a>
+        </div>
+
+        <div class="meta-strip">
+          <span class="meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            Hangzhou, China
+          </span>
+          <span class="meta-sep" aria-hidden="true">/</span>
+          <span class="meta-item">
+            Advisor:
+            <a href="https://person.zju.edu.cn/dxwang" target="_blank" rel="noopener noreferrer">Prof. Dongxia Wang</a>
+          </span>
+        </div>
+      </div>
+
+      <aside class="hero-photo-col" aria-label="Portrait of Hongze Wang">
+        <figure class="portrait-frame">
+          <img
+            src="assets/avatar.jpg"
+            alt="Portrait of Hongze Wang"
+            width="344"
+            height="428"
+            loading="eager"
+          />
+        </figure>
+      </aside>
+    </section>
+
+    <!-- Research Interests -->
+    <section id="research" class="content-section section-reveal">
+      <div class="section-header">
+        <h2 class="section-title">Research Interests</h2>
+        <span class="section-index" aria-hidden="true">01</span>
+      </div>
+
+      <div class="research-grid">
+        <article class="research-card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"></path>
+              <circle cx="12" cy="12" r="3"></circle>
+            </svg>
+          </div>
+          <h3 class="card-title">Multimodal Large Language Models</h3>
+          <p class="card-desc">
+            Understanding and advancing large foundation models that unify visual perception, language comprehension, and multimodal reasoning.
+          </p>
+        </article>
+
+        <article class="research-card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="5" r="2.5"></circle>
+              <circle cx="5" cy="19" r="2.5"></circle>
+              <circle cx="19" cy="19" r="2.5"></circle>
+              <path d="M10.8 7.2 6.2 16.8"></path>
+              <path d="M13.2 7.2 17.8 16.8"></path>
+              <path d="M7.5 19h9"></path>
+            </svg>
+          </div>
+          <h3 class="card-title">AI Agents</h3>
+          <p class="card-desc">
+            Designing intelligent, autonomous agents powered by large language models capable of planning, interaction, and solving complex real-world tasks.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="content-section section-reveal">
+      <div class="section-header">
+        <h2 class="section-title">Education</h2>
+        <span class="section-index" aria-hidden="true">02</span>
+      </div>
+
+      <ol class="timeline">
+        <li class="timeline-item">
+          <div class="timeline-period">2026 &ndash; Present</div>
+          <div class="timeline-body">
+            <div class="timeline-heading">
+              <h3 class="timeline-org">Zhejiang University</h3>
+              <span class="timeline-badge">M.Eng.</span>
+            </div>
+            <p class="timeline-degree">Electronic Information &middot; College of Control Science and Engineering</p>
+            <p class="timeline-detail">
+              Advised by <a href="https://person.zju.edu.cn/dxwang" target="_blank" rel="noopener noreferrer">Prof. Dongxia Wang</a>
+            </p>
+          </div>
+        </li>
+
+        <li class="timeline-item">
+          <div class="timeline-period">2022 &ndash; 2026</div>
+          <div class="timeline-body">
+            <div class="timeline-heading">
+              <h3 class="timeline-org">Zhejiang University</h3>
+              <span class="timeline-badge">B.Eng.</span>
+            </div>
+            <p class="timeline-degree">Control Science and Engineering &middot; College of Control Science and Engineering</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Publications -->
+    <section id="publications" class="content-section section-reveal">
+      <div class="section-header">
+        <h2 class="section-title">Publications</h2>
+        <span class="section-index" aria-hidden="true">03</span>
+      </div>
+
+      <div class="empty-state">
+        <p class="empty-state-title">Coming soon</p>
+        <p class="empty-state-desc">
+          Publications and preprints will be listed here as research works become publicly available.
+        </p>
+      </div>
+
+      <!--
+      ========================================================================
+      PUBLICATION ITEM TEMPLATE (Uncomment & duplicate when adding papers)
+      ========================================================================
+      <ol class="pub-list">
+        <li class="pub-item">
+          <div class="pub-meta">
+            <span class="pub-venue">ACL 2027</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Your Paper Title Here</h3>
+            <p class="pub-authors">
+              <strong>Hongze Wang</strong>, Co-Author One, Dongxia Wang
+            </p>
+            <div class="pub-links">
+              <a href="https://arxiv.org/abs/xxxx.xxxxx" target="_blank" rel="noopener noreferrer">Paper</a>
+              <a href="https://github.com/HongzeWang0222/repo" target="_blank" rel="noopener noreferrer">Code</a>
+              <a href="#" target="_blank" rel="noopener noreferrer">Project Page</a>
+            </div>
+          </div>
+        </li>
+      </ol>
+      ========================================================================
+      -->
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; <span id="current-year">2026</span> Hongze Wang &middot; Zhejiang University</p>
+      <div class="footer-links">
+        <a href="mailto:hongzewang@zju.edu.cn">Email</a>
+        <a href="https://github.com/HongzeWang0222" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://person.zju.edu.cn/dxwang" target="_blank" rel="noopener noreferrer">Advisor</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
